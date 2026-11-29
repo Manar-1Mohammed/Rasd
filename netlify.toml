@@ -1,0 +1,4 @@
+[[redirects]]
+  from = "/api/second-opinion"
+  to = "/.netlify/functions/second-opinion"
+  status = 200
